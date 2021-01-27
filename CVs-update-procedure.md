@@ -17,6 +17,7 @@
     * create a pull request via GitHub web interface
 
 5. Review changes, merge into master and delete branch via GitHub
+    * The `files` tab on the web page provides a GUI way to review changes across all files (and making sure that no problems have crept in)
     * `git checkout master` (switch if you are not)
     * `git fetch --all -p` (grab all relevant changes before a pull, along with pruning dead branches)
     * `git pull` (finally pull all changes to bring your master up-to-date)
