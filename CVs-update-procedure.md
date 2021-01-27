@@ -16,6 +16,6 @@
     * `git branch -D issue<number>_<username>_<issue description>`
 7. Tag release and push to github
     * `git tag -a <release number> -m "<release comment>"`
-    * `git push origin <release number>
+    * `git push origin <release number>`
 
 
